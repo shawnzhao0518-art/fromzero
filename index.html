@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>从零开始搭建一个网站：最简单的入门教程</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+    {
+      "imports": {}
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Shawn</a>
+      <nav class="nav" id="nav">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="resources.html">Resources</a>
+        <a href="about.html">About</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>你的网站，从今天开始。</h1>
+          <p class="tagline">本项目是一本交互式入门电子书，带章节导航、操作指南与任务提示，即便没有编程经验也能学会搭建网站。</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="tutorial.html">开始教程</a>
+            <a class="btn" href="https://github.com/" target="_blank" rel="noopener">查看代码</a>
+            <a class="btn" href="https://vercel.com/" target="_blank" rel="noopener">在线演示</a>
+          </div>
+          <p class="muted note" style="margin-top:12px;font-size:13px;color:var(--muted)">作者：Shawn</p>
+        </div>
+        <div class="hero-card">
+          <svg viewBox="0 0 600 400" class="hero-illustration" aria-hidden="true">
+            <rect x="20" y="20" rx="12" ry="12" width="560" height="360" fill="#f6f7f9"></rect>
+            <rect x="48" y="56" width="504" height="40" rx="6" fill="#fff"></rect>
+            <rect x="48" y="112" width="504" height="18" rx="4" fill="#fff"></rect>
+            <rect x="48" y="138" width="360" height="16" rx="4" fill="#fff"></rect>
+            <rect x="48" y="170" width="504" height="18" rx="4" fill="#fff"></rect>
+            <rect x="48" y="204" width="220" height="120" rx="8" fill="#fff"></rect>
+            <rect x="280" y="204" width="272" height="56" rx="8" fill="#fff"></rect>
+            <rect x="280" y="270" width="272" height="54" rx="8" fill="#fff"></rect>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="preview container" id="preview">
+      <h2>快速预览教程章节</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">1</div>
+          <h3>认识网站</h3>
+          <p>前端 / 后端 / 数据库基础，理解网站的构成。</p>
+          <a class="link-btn" href="tutorial.html#chapter-1">阅读</a>
+        </article>
+        <article class="card">
+          <div class="icon">2</div>
+          <h3>选择类型</h3>
+          <p>选择你的网站类型：展示型、博客型或工具型。</p>
+          <a class="link-btn" href="tutorial.html#chapter-2">查看</a>
+        </article>
+        <article class="card">
+          <div class="icon">3</div>
+          <h3>准备材料</h3>
+          <p>准备文案、Logo 和 GitHub 账号。</p>
+          <a class="link-btn" href="tutorial.html#chapter-3">准备</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Shawn</div>
+      <div class="footer-links">
+        <a class="btn small" href="https://github.com/" target="_blank" rel="noopener">查看源码</a>
+        <a class="btn small" href="https://vercel.com/" target="_blank" rel="noopener">在线部署</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>

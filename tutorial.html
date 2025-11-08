@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>教程 - 从零开始搭建一个网站</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Shawn</a>
+      <nav class="nav" id="nav2">
+        <a href="index.html">Home</a>
+        <a href="tutorial.html" aria-current="page">Tutorial</a>
+        <a href="resources.html">Resources</a>
+        <a href="about.html">About</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle2" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container ebook">
+    <aside class="ebook-sidebar" aria-label="章节导航">
+      <div class="ebook-header">
+        <h3>教程目录</h3>
+        <div class="progress" id="ebookProgress"><span class="progress-bar"></span></div>
+      </div>
+      <nav class="chap-nav" id="chapNav">
+        <a href="#chapter-1" data-chapter="1" class="active">第1章 · 认识网站</a>
+        <a href="#chapter-2" data-chapter="2">第2章 · 确定网站类型</a>
+        <a href="#chapter-3" data-chapter="3">第3章 · 准备材料</a>
+        <a href="#chapter-4" data-chapter="4">第4章 · 开始搭建</a>
+        <a href="#chapter-5" data-chapter="5">第5章 · 添加功能</a>
+        <a href="#chapter-6" data-chapter="6">第6章 · 上线与维护</a>
+      </nav>
+      <div class="ebook-footer">
+        <small>作者：Shawn</small>
+      </div>
+    </aside>
+
+    <section class="ebook-content" id="ebookContent">
+      <!-- Chapter 1 -->
+      <article class="chapter" id="chapter-1" data-chapter="1">
+        <h2>第1章：认识网站</h2>
+        <p class="objective"><strong>学习目标：</strong>理解网站的基本结构，包括前端、后端和数据库。</p>
+
+        <div class="guide">
+          <h4>操作指南</h4>
+          <ol>
+            <li>打开浏览器并访问任意网站。</li>
+            <li>右键选择“查看源代码”，认识 HTML 标签结构。</li>
+            <li>按 F12 打开开发者工具，观察 HTML、CSS、JS 的对应关系。</li>
+            <li>在桌面新建一个 <code>index.html</code> 文件，用记事本输入：<code>&lt;h1&gt;Hello, world!&lt;/h1&gt;</code> 并保存。</li>
+            <li>双击打开文件，看到网页文字显示。</li>
+          </ol>
+        </div>
+
+        <div class="task">
+          <h4>实战任务</h4>
+          <p>创建一个本地 HTML 网页，并让它在浏览器中成功显示。</p>
+          <div class="task-actions">
+            <button class="btn" data-action="mark-done" data-chapter="1">标记为完成</button>
+            <a class="btn" href="https://developer.mozilla.org/zh-CN/docs/Learn/HTML" target="_blank" rel="noopener">HTML入门教程</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 2 -->
+      <article class="chapter" id="chapter-2" data-chapter="2" hidden>
+        <h2>第2章：确定网站类型</h2>
+        <p class="objective"><strong>学习目标：</strong>根据目标选择合适的网站类型。</p>
+
+        <div class="guide">
+          <h4>操作指南</h4>
+          <ol>
+            <li>思考你的网站目的：展示作品、写博客或提供功能？</li>
+            <li>在纸上画出简单网站结构图（主页、关于、联系等）。</li>
+            <li>打开 <a href="https://framer.com/templates" target="_blank" rel="noopener">Framer 模板</a>，参考网站风格。</li>
+            <li>确定网站主题配色与文字风格。</li>
+            <li>将所有内容素材整理在一个文件夹中。</li>
+          </ol>
+        </div>
+
+        <div class="task">
+          <h4>实战任务</h4>
+          <p>画出你的网站页面结构图（Sitemap）。</p>
+          <div class="task-actions">
+            <button class="btn" data-action="mark-done" data-chapter="2">标记为完成</button>
+            <a class="btn" href="https://framer.com/templates" target="_blank" rel="noopener">查看模板</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 3 -->
+      <article class="chapter" id="chapter-3" data-chapter="3" hidden>
+        <h2>第3章：准备材料</h2>
+        <p class="objective"><strong>学习目标：</strong>准备好网站所需的内容与工具。</p>
+
+        <div class="guide">
+          <h4>操作指南</h4>
+          <ol>
+            <li>注册一个 <a href="https://github.com/join" target="_blank" rel="noopener">GitHub 账号</a>。</li>
+            <li>下载并安装 <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">VS Code</a>。</li>
+            <li>创建一个新文件夹 <code>mywebsite</code>。</li>
+            <li>在里面新建 <code>index.html</code> 文件。</li>
+            <li>写入基础结构并保存：<pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;My Website&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Welcome to my site!&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</pre></li>
+          </ol>
+        </div>
+
+        <div class="task">
+          <h4>实战任务</h4>
+          <p>完成 GitHub 注册并在本地创建网站文件夹与初始页面。</p>
+          <div class="task-actions">
+            <button class="btn" data-action="mark-done" data-chapter="3">标记为完成</button>
+            <a class="btn" href="https://github.com/join" target="_blank" rel="noopener">注册 GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 4 (placeholder content for continuity) -->
+      <article class="chapter" id="chapter-4" data-chapter="4" hidden>
+        <h2>第4章：开始搭建</h2>
+        <p class="objective"><strong>学习目标：</strong>将静态文件上传到 GitHub 并用 Vercel 部署。</p>
+
+        <div class="guide">
+          <h4>操作指南</h4>
+          <ol>
+            <li>在 GitHub 上创建一个新仓库并将本地文件推送到仓库（或上传 ZIP）。</li>
+            <li>登录 <a href="https://vercel.com" target="_blank" rel="noopener">Vercel</a>，连接 GitHub 仓库并部署。</li>
+            <li>等待部署完成并打开你的在线演示链接。</li>
+          </ol>
+        </div>
+
+        <div class="task">
+          <h4>实战任务</h4>
+          <p>使用 GitHub 和 Vercel 将你的静态网站发布到线上。</p>
+          <div class="task-actions">
+            <button class="btn" data-action="mark-done" data-chapter="4">标记为完成</button>
+            <a class="btn" href="https://vercel.com" target="_blank" rel="noopener">访问 Vercel</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 5 -->
+      <article class="chapter" id="chapter-5" data-chapter="5" hidden>
+        <h2>第5章：添加功能</h2>
+        <p class="objective"><strong>学习目标：</strong>为网站添加表单、数据库等动态功能。</p>
+
+        <div class="guide">
+          <h4>操作指南</h4>
+          <ol>
+            <li>了解表单如何工作（HTML 表单、POST 请求）。</li>
+            <li>选择后端或后端即服务平台，如 <a href="https://supabase.com/docs" target="_blank" rel="noopener">Supabase</a>。</li>
+            <li>创建一个简单联系表单并尝试将数据发送到后端/测试端点。</li>
+          </ol>
+        </div>
+
+        <div class="task">
+          <h4>实战任务</h4>
+          <p>实现一个可提交的联系表单并记录或查看提交结果。</p>
+          <div class="task-actions">
+            <button class="btn" data-action="mark-done" data-chapter="5">标记为完成</button>
+            <a class="btn" href="https://supabase.com/docs" target="_blank" rel="noopener">Supabase 文档</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Chapter 6 -->
+      <article class="chapter" id="chapter-6" data-chapter="6" hidden>
+        <h2>第6章：上线与维护</h2>
+        <p class="objective"><strong>学习目标：</strong>域名绑定、性能优化与长期维护要点。</p>
+
+        <div class="guide">
+          <h4>操作指南</h4>
+          <ol>
+            <li>在域名注册商（例如 <a href="https://namecheap.com" target="_blank" rel="noopener">Namecheap</a>）购买域名。</li>
+            <li>在 Vercel（或你使用的平台）中绑定域名并完成 DNS 配置。</li>
+            <li>检查页面性能、图片优化与 SEO 简要改进。</li>
+          </ol>
+        </div>
+
+        <div class="task">
+          <h4>实战任务</h4>
+          <p>为你的网站绑定域名并完成一次基本性能检查（例如 Lighthouse）。</p>
+          <div class="task-actions">
+            <button class="btn" data-action="mark-done" data-chapter="6">标记为完成</button>
+            <a class="btn" href="https://namecheap.com" target="_blank" rel="noopener">购买域名</a>
+          </div>
+        </div>
+      </article>
+
+      <nav class="chapter-controls">
+        <button class="btn" id="prevChapter" aria-label="上一章">← 上一章</button>
+        <button class="btn primary" id="nextChapter" aria-label="下一章">下一章 →</button>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year2"></span> Shawn</div>
+      <div class="footer-links">
+        <a class="btn small" href="https://github.com/" target="_blank" rel="noopener">查看源码</a>
+        <a class="btn small" href="https://vercel.com/" target="_blank" rel="noopener">在线部署</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
